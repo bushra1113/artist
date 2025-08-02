@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image Grid with Hover Text</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .grid-item {
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      border-radius: 10px;
+    }
+
+    .grid-item img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .grid-item:hover img {
+      transform: scale(1.1);
+    }
+
+    .hover-text {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      font-size: 1.2em;
+      text-align: center;
+      padding: 10px;
+    }
+
+    .grid-item:hover .hover-text {
+      opacity: 1;
+    }
+    h3{text-align: center; font-family:cursive;
+    }
+      p{
+        text-align:center; font-size:1.2em; padding: 20px;font-family:cursive;
+      }
+  </style>
+</head>
+<body>
+    <h3>LIMITED EDITIONS</h3>
+  
+<p>
+Photographic collage artworks and digital paintings are available as limited edition fine art giclee prints, printed on Hahnemuhle, 100% cotton, acid-free paper with a white border for easy framing.   
+The prints of this artwork are produced to the highest standards, under the direct supervision of artist Nikolina Petolas, thoroughly proofed, checked, and securely packaged in a sturdy tube for shipping.  
+During the proofing process we work closely with certified fine art print studio to produce colours and finishes for every artwork, with attention to colours and crisp details of the print.  Each print is hand signed, numbered, and accompanied with a signed Certificate of Authenticity and serial number, using secure holographic identification.  All quoted dimensions represent the actual printed image size, not the paper size. 
+We understand that every order is unique and will be processed accordingly to accommodate your specific needs and preferences. 
+If you a</p>
+
+  <div class="grid-container">
+    <div class="grid-item">
+      <img src="https://i.pinimg.com/1200x/15/a2/87/15a287d38b901b5b06b7a3abaf58233e.jpg" alt="Image 1">
+      <div class="hover-text">The tales<br>$450</div>
+    </div>
+    <div class="grid-item">
+      <img src="https://i.pinimg.com/736x/fc/58/7e/fc587e63b3dca6a364c3c5b8373d9350.jpg" alt="Image 2">
+      <div class="hover-text">True colors<br>$425</div>
+    </div>
+    <div class="grid-item">
+      <img src="https://i.pinimg.com/736x/7a/eb/91/7aeb912fc3ef1d771c7b0b160623d75f.jpg" alt="Image 3">
+      <div class="hover-text">Journey<br>$200</div>
+    </div>
+        <div class="grid-item">
+      <img src="https://i.pinimg.com/736x/2b/e0/20/2be0203669376e4f0fb4333e6c3edf48.jpg" alt="Image 4">
+      <div class="hover-text">The light<br>$150</div>
+    </div>
+        <div class="grid-item">
+      <img src="https://i.pinimg.com/736x/1f/31/7e/1f317e2125275f572b1f45cb3ac91f9a.jpg" alt="Image 5">
+      <div class="hover-text">Fade beauty<br>$300</div>
+    </div>
+        <div class="grid-item">
+      <img src="https://i.pinimg.com/736x/f6/06/22/f60622fc1a1d61b2e502513ddbf22cf3.jpg" alt="Image 6">
+      <div class="hover-text">Miles away<br>$334</div>
+    </div>
+        <div class="grid-item">
+      <img src="https://i.pinimg.com/736x/fe/11/62/fe1162c8c4714b536f0204ff0e4b0a8f.jpg" alt="Image 7">
+      <div class="hover-text">The Island<br>$250</div>
+    </div>
+        <div class="grid-item">
+      <img src="https://i.pinimg.com/736x/91/d1/3c/91d13ca90abcf92b932b34e922e712b7.jpg" alt="Image 8">
+      <div class="hover-text">Passing strangers<br>$300</div>
+    </div>
+    
+  </div>
+
+</body>
+</html>
